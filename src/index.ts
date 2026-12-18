@@ -50,7 +50,8 @@ const bingoTracker = new Map<string, BingoRecord>();
         const targetUserId = match[1];
         const record = bingoTracker.get(targetUserId);
         if (!record) {
-            await respond("<@${targetUserId}> hasn't scored any bingos yet!");
+            await respond(`<@${targetUserId}> hasn't scored any bingos yet!`);
+
             return;
         }
         await respond({
